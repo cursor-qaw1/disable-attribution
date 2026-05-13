@@ -5,6 +5,10 @@ export default function App() {
   const [items, setItems] = useState([])
   const [draft, setDraft] = useState('')
 
+  function logGreeting() {
+    console.log('How goes it?')
+  }
+
   function addItem(e) {
     e.preventDefault()
     const text = draft.trim()
@@ -20,6 +24,10 @@ export default function App() {
   return (
     <main className="app">
       <h1>To-do</h1>
+
+      <button className="greeting" type="button" onClick={logGreeting}>
+        Log greeting
+      </button>
 
       <form className="add" onSubmit={addItem}>
         <input
